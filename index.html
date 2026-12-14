@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#070b13">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consultório Dentista | Odontologia com carinho e tecnologia</title>
+<meta name="description" content="Odontologia com carinho, tecnologia e excelência para transformar seu sorriso. Agende sua consulta com o DR.Fulaninho">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr" href="#sobre" style="position:absolute;left:-999px">Ir para o conteúdo</a>
+<header><div class="wrap"><nav class="glass">
+<a class="logo" href="#topo" data-c="clinic"></a>
+<button class="btn ghost sm menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#sobre">Sobre</a><a href="#procedimentos">Procedimentos</a><a href="#resultados">Resultados</a><a href="#onde">Onde estamos</a><a href="#avaliacoes">Avaliações</a>
+<a class="btn main sm" data-wa href="#" target="_blank" rel="noopener">Agendar</a>
+</div></nav></div></header>
+
+<main id="topo">
+<section class="hero" id="hero">
+<video class="hero-video" autoplay muted playsinline aria-hidden="true">
+<source src="ANIMACAO-DENTE.mp4" type="video/mp4">
+</video>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<span class="name glass" data-c="clinic"></span>
+<h1>Seu sorriso merece cuidado especial.</h1>
+<p class="lead">Odontologia com carinho, tecnologia e excelência para transformar seu sorriso.</p>
+<div class="cta"><a class="btn main" data-wa href="#" target="_blank" rel="noopener">Agende sua consulta</a><a class="btn ghost" href="#procedimentos">Conheça nossos procedimentos</a></div>
+</div>
+</div></div></section>
+
+<section id="sobre"><div class="wrap">
+<div class="head"><h2>Sobre a <span data-c="dentist"></span></h2></div>
+<div class="about-grid">
+<div class="about-photo glass" id="aboutPhoto"></div>
+<div class="about-body" id="aboutBody"></div>
+</div></div></section>
+
+<section id="procedimentos"><div class="wrap">
+<div class="head"><h2>Procedimentos odontológicos</h2><p class="lead">Tratamentos para cuidar da saúde e da estética do seu sorriso.</p></div>
+<div class="grid" id="procGrid"></div>
+</div></section>
+
+<section id="resultados"><div class="wrap">
+<div class="head"><h2>Resultados e procedimentos</h2><p class="lead">Fotos e vídeos reais do consultório. Toque numa imagem para ampliar.</p></div>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section id="onde"><div class="wrap">
+<div class="head"><h2>Onde estamos</h2></div>
+<div class="map-grid">
+<div class="map glass" id="map"></div>
+<div class="info glass">
+<h3 data-c="clinic"></h3><p id="addr"></p><p id="hours" class="geo"></p>
+<a class="btn main" id="route" href="#" target="_blank" rel="noopener">Como chegar</a>
+<a class="btn ghost" id="openMaps" href="#" target="_blank" rel="noopener">Abrir no Google Maps</a>
+<button class="btn ghost" id="geoBtn" type="button">Traçar rota a partir de onde estou</button>
+<p class="geo" id="geoMsg">A localização do visitante só é usada se você permitir, e apenas para montar a rota.</p>
+</div></div></div></section>
+
+<section id="avaliacoes"><div class="wrap">
+<div class="head"><h2>O que nossos pacientes dizem</h2></div>
+<div class="rate" id="rate"></div>
+<div class="car-wrap"><div class="car" id="car" tabindex="0" aria-label="Avaliações do Google"></div></div>
+<div class="row"><div class="arrows"><button class="btn ghost sm" id="prev" aria-label="Avaliações anteriores">←</button><button class="btn ghost sm" id="next" aria-label="Próximas avaliações">→</button></div>
+<a class="btn main" id="allRev" href="#" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot glass">
+<div><h3 class="logo" data-c="clinic"></h3><p data-c="dentist"></p><p id="fAddr"></p></div>
+<div><h3>Contato</h3><a id="fTel" href="#"></a><a data-wa href="#" target="_blank" rel="noopener">WhatsApp</a><p id="fHours"></p></div>
+<div><h3>Navegação</h3><a href="#sobre">Sobre</a><a href="#procedimentos">Procedimentos</a><a href="#resultados">Resultados</a><a href="#onde">Onde estamos</a></div>
+<div><h3>Redes</h3><div id="social"></div><a href="#" id="privBtn">Política de privacidade</a></div>
+</div><p class="legal">© <span id="yr"></span> <span data-c="clinic"></span>. Todos os direitos reservados.</p></div></footer>
+
+<a class="wa" data-wa href="#" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 12 23.8h.1A11.8 11.8 0 0 0 20.5 3.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.700 3.700 0 0 0-1.1 2.700 6.400 6.400 0 0 0 1.300 3.400 14.700 14.700 0 0 0 5.600 5c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<dialog id="dlg"><div class="dlg glass" id="dlgBody"></div></dialog>
+
+<script type="application/ld+json" id="ld"></script>
+<script src="script.js"></script>
+</body>
+</html>
