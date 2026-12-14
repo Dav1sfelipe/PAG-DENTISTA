@@ -16,7 +16,7 @@ const CONFIG = {
   mapsPlaceholder: "Brasil",                // região mostrada enquanto o endereço está vazio
 
   instagram: "", facebook: "", youtube: "", // URLs completas
-  aboutPhoto: "",                           // foto da Dra. Manuela, ex.: "assets/manuela.jpg"
+  aboutPhoto: "assets/manuela-queiroz.jpg", // foto da Dra. Manuela
   about: {
     intro: "A Dra. Manuela Queiroz acredita que um bom tratamento começa com uma boa conversa. Cada consulta tem tempo para ouvir, examinar com calma e explicar o que está acontecendo, em linguagem simples.",
     philosophy: "O objetivo é que você se sinta à vontade na cadeira e participe das decisões sobre o próprio sorriso, da limpeza de rotina aos tratamentos mais completos.",
